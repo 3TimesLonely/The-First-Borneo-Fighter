@@ -25,7 +25,7 @@ Although not perfectly balanced, it was made as a fun high school project inspir
 
 ## 🌐 Try It Out
 You can open or remix the game directly through Thunkable:  
-👉 [**Play The First Borneo Fighter on Thunkable**](https://x.thunkable.com/copy/bc9b16813db98d28fd0b372c5d113988)
+👉 [**Play The First Borneo Fighter on Thunkable**](https://x.thunkable.com/projectPage/660cd2ae04e83819ae90812c)
 
 *(The link is temporary — Thunkable free links expire after 60 days, but the period resets if downloaded again.)*
 
