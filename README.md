@@ -65,7 +65,7 @@ Walaupun belum seimbang sepenuhnya, game ini dibuat sebagai proyek akhir kelas 1
 
 ### 🌐 Coba Game-nya
 Mainkan langsung atau remix game ini melalui Thunkable:  
-👉 [**Mainkan The First Borneo Fighter di Thunkable**](https://x.thunkable.com/copy/bc9b16813db98d28fd0b372c5d113988)
+👉 [**Mainkan The First Borneo Fighter di Thunkable**](https://x.thunkable.com/projectPage/660cd2ae04e83819ae90812c)
 
 *(Tautan akan kedaluwarsa setelah 60 hari, tetapi akan aktif kembali jika proyek diunduh ulang.)*
 
